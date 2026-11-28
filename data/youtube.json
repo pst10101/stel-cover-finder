@@ -1,5 +1,5 @@
 {
- "updatedAt": 1795853278153,
+ "updatedAt": 1795897335214,
  "channels": {
   "@ayatsunoyuni": {
    "videos": [
@@ -2028,6 +2028,7 @@
   },
   "UCQmcltnre6aG9SkDRYZqFIg": {
    "videos": [
+    {"id":"rFOYNcD51S0","ch":"UCQmcltnre6aG9SkDRYZqFIg","m":"rin","title":"Toxic till the end [로제 (ROSÉ)] / 아오쿠모 린 (Aokumo Rin) Cover","pub":1795865411000,"dur":158},
     {"id":"qNOFi7GzpfM","ch":"UCQmcltnre6aG9SkDRYZqFIg","m":"rin","title":"괴도 F의 대본 ~사라진 다이아몬드의 수수께끼~ [ひとしずく×やま△] / 스텔라이브 (STELLIVE) Cover","pub":1793444410000,"dur":246},
     {"id":"JLM7z8afU4s","ch":"UCQmcltnre6aG9SkDRYZqFIg","m":"rin","title":"아 프리오리 (Mrs. GREEN APPLE 「ア・プリオリ」) / 아오쿠모 린(Aokumo Rin) Cover","pub":1791804609000,"dur":207},
     {"id":"Qi_JLmXBFFo","ch":"UCQmcltnre6aG9SkDRYZqFIg","m":"rin","title":"불가행력 [不可幸力 / Vaundy ] / 아오쿠모 린 (Aokumo Rin) Cover","pub":1790762408000,"dur":201},
@@ -2089,6 +2090,7 @@
     {"id":"UWa_OiXDiQA","ch":"UCQmcltnre6aG9SkDRYZqFIg","m":"rin","title":"유령도쿄(Ayase) / 아오쿠모 린(Aokumo Rin) Cover","pub":1715850007000,"dur":203,"o":"幽霊東京/Ayase"}
    ],
    "seen": [
+    "rFOYNcD51S0",
     "LotnvFWsRpA",
     "sAElkHc4cnM",
     "yKNNfsnVbcY",
@@ -2387,8 +2389,7 @@
     "E_K5cYIj1YU",
     "qwXBRvWWFIk",
     "Kp3dbwSN6zo",
-    "dsTC_Y2VJpY",
-    "WL78WmQtAeg"
+    "dsTC_Y2VJpY"
    ],
    "id": "UCQmcltnre6aG9SkDRYZqFIg",
    "title": "아오쿠모 린 AOKUMO RIN",
@@ -2833,6 +2834,7 @@
     {"id":"lfxl4YlY0lE","ch":"UCj0c1jUr91dTetIQP2pFeLA","m":"riko","title":"용사(YOASOBI) / 유즈하 리코(Yuzuha Riko) cover","pub":1715936407000,"dur":196}
    ],
    "seen": [
+    "eWrwgrBHK2o",
     "Nc0Qjvm1pZU",
     "ougGESpkKJ0",
     "4nY06Nb4rrg",
@@ -3131,8 +3133,7 @@
     "UqiUIX3QpCk",
     "Z4zh-IAoPeI",
     "Tejq1P1TF-M",
-    "HX6_krpBMIo",
-    "I6Tly513X5M"
+    "HX6_krpBMIo"
    ],
    "id": "UCj0c1jUr91dTetIQP2pFeLA",
    "title": "유즈하 리코 YUZUHA RIKO",
@@ -3179,6 +3180,7 @@
     {"id":"KtZi0BN6lwg","ch":"UCYxLMfeX1CbMBll9MsGlzmw","m":"shibuki","title":"너에게 메롱(一二三) / 텐코 시부키(Tenko Shibuki) cover","pub":1715846407000,"dur":221}
    ],
    "seen": [
+    "1Xe5fALPnNk",
     "6wF61wzDpew",
     "E0-RUYMH26c",
     "6Cjwydy5Nrs",
@@ -3477,8 +3479,7 @@
     "WH5AzAYB_zk",
     "swC7KPIamCg",
     "QCpEjMw1MFc",
-    "irnUpk7tcF4",
-    "6rUGxHxeR5A"
+    "irnUpk7tcF4"
    ],
    "id": "UCYxLMfeX1CbMBll9MsGlzmw",
    "title": "텐코 시부키 TENKO SHIBUKI",
