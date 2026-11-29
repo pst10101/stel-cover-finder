@@ -1,5 +1,5 @@
 {
- "updatedAt": 1795938248381,
+ "updatedAt": 1795985036110,
  "members": [
   {"key":"yuni","name":"아야츠노 유니","short":"유니","unit":"1기 EVERYS","ch":true,"collected":true},
   {"key":"huya","name":"사키하네 후야","short":"후야","unit":"1기 EVERYS","ch":true,"collected":true},
@@ -19,6 +19,7 @@
   {"key":"gangzi","name":"강지","short":"강지","unit":"대표","ch":false,"collected":false}
  ],
  "covers": [
+  {"id":"2h-xow2kpDs","d":"2026-11-29","t":"시간의 비, 최종전쟁","m":["mary"],"k":["개인"],"o":"Orangestar","yt":"시간의 비, 최종전쟁 [時ノ雨、最終戦争 l Orangestar] / 토키노 메리 (Tokino Mary) Cover"},
   {"id":"rFOYNcD51S0","d":"2026-11-28","t":"Toxic till the end [로제 (ROSÉ)]","m":["rin"],"k":["개인"],"yt":"Toxic till the end [로제 (ROSÉ)] / 아오쿠모 린 (Aokumo Rin) Cover"},
   {"id":"QuPmTX-GcAU","d":"2026-11-22","t":"HELP!! [Kobo Kanaeru]","m":["toa"],"k":["개인"],"yt":"HELP!! [Kobo Kanaeru] / 시즈키 토아 (Shizuki Toa) Cover"},
   {"id":"dR6Qwbyi4hY","d":"2026-11-11","t":"(허락 안 받고 몰래 올리는) 모르시나요 🎶","m":["yuni"],"k":["개인","쇼츠"],"yt":"(허락 안 받고 몰래 올리는) 모르시나요 cover 🎶 #유니 #스텔라이브 #STELLIVE"},
