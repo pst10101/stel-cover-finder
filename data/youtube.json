@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797068857872,
+ "updatedAt": 1797136994385,
  "channels": {
   "@ayatsunoyuni": {
    "videos": [
@@ -2398,6 +2398,7 @@
   },
   "UCcA21_PzN1EhNe7xS4MJGsQ": {
    "videos": [
+    {"id":"TCPva25tZg8","ch":"UCcA21_PzN1EhNe7xS4MJGsQ","m":"nana","title":"잠드는 거리 [「ねむるまち」 / くじら] / 하나코 나나 COVER","pub":1797072606000,"dur":198},
     {"id":"8lD-6Xyq4Lg","ch":"UCcA21_PzN1EhNe7xS4MJGsQ","m":"nana","title":"발랄라이카 [ BALALAIKA / 9Lana ] / 하나코 나나 COVER","pub":1794400209000,"dur":192},
     {"id":"bmFg-paLaMI","ch":"UCcA21_PzN1EhNe7xS4MJGsQ","m":"nana","title":"브레인 롯 (도쿄 마나카) | 불러보았다 (나나 드라이브)","pub":1791711636000,"dur":125},
     {"id":"F7kdEX0VRss","ch":"UCcA21_PzN1EhNe7xS4MJGsQ","m":"nana","title":"[4K] Dance The Night Away - TWICE(트와이스) / 하나코 나나 3D Cover","pub":1790308818000,"dur":186},
@@ -2455,6 +2456,7 @@
     {"id":"v7UNI2YuqFc","ch":"UCcA21_PzN1EhNe7xS4MJGsQ","m":"nana","title":"가짜 얼굴(yama) /하나코 나나 COVER","pub":1715932807000,"dur":151,"o":"yama『偽顔』"}
    ],
    "seen": [
+    "TCPva25tZg8",
     "jW5-2hq0dm4",
     "374BQjMla10",
     "4soYEdX36xU",
@@ -2753,8 +2755,7 @@
     "Aiuddd0mCIs",
     "w9QkBZXq5ug",
     "qqitwe9GIYI",
-    "1wPdzEFPMMk",
-    "xw4CWUhn_8Y"
+    "1wPdzEFPMMk"
    ],
    "id": "UCcA21_PzN1EhNe7xS4MJGsQ",
    "title": "하나코 나나 HANAKO NANA",
