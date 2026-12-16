@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797410621427,
+ "updatedAt": 1797455751843,
  "channels": {
   "@ayatsunoyuni": {
    "videos": [
@@ -339,6 +339,7 @@
     {"id":"eeIMg68ug9Y","ch":"UC0YQnenKBCu5sGb7H61n6HA","m":"huya","title":"별자리가 될 수 있다면 (星座になれたら) l 사키하네 후야(Sakihane Huya) Cover","pub":1758279606000,"dur":259}
    ],
    "seen": [
+    "twlCBiBNPnM",
     "n6gpTE1f6nk",
     "dAjTtNYccVE",
     "QZ5QsDE0c1k",
@@ -637,8 +638,7 @@
     "idVGVcyBMZo",
     "K4BFzOc7wqI",
     "5ntzbVUdLqk",
-    "6zYm3edg1oY",
-    "ezK1y1-rkx4"
+    "6zYm3edg1oY"
    ],
    "id": "UC0YQnenKBCu5sGb7H61n6HA",
    "title": "사키하네 후야 SAKIHANE HUYA",
@@ -1368,6 +1368,7 @@
     {"id":"gBWIv6NvLcU","ch":"UC1afpiIuBDcjYlmruAa0HiA","m":"hina","title":"낙향(都落ち) / 시라유키 히나 Cover","pub":1686204009000,"dur":251,"o":"ヨルシカ - 都落ち"}
    ],
    "seen": [
+    "v_jPwJCJe3o",
     "ta39SlxOghk",
     "qECRqai2otM",
     "SUsYc34fnOA",
@@ -1666,8 +1667,7 @@
     "oajv5NT9qHI",
     "0qKvXMo-ilo",
     "r9beTs4ByNM",
-    "op2VR7LJWfw",
-    "ktqWdSdszW0"
+    "op2VR7LJWfw"
    ],
    "id": "UC1afpiIuBDcjYlmruAa0HiA",
    "title": "시라유키 히나 SHIRAYUKI HINA",
@@ -3184,6 +3184,7 @@
     {"id":"KtZi0BN6lwg","ch":"UCYxLMfeX1CbMBll9MsGlzmw","m":"shibuki","title":"너에게 메롱(一二三) / 텐코 시부키(Tenko Shibuki) cover","pub":1715846407000,"dur":221}
    ],
    "seen": [
+    "ohoUZ8AXTAA",
     "NEY13sjiFhQ",
     "ZcpEejLdcUQ",
     "lgG_R901xWo",
@@ -3482,8 +3483,7 @@
     "uPHumzdMUsw",
     "QSUvZby8TQs",
     "il_wazEJE5A",
-    "94BUpTwh-44",
-    "RbsFUbWp-gs"
+    "94BUpTwh-44"
    ],
    "id": "UCYxLMfeX1CbMBll9MsGlzmw",
    "title": "텐코 시부키 TENKO SHIBUKI",
@@ -3541,10 +3541,12 @@
   },
   "@TokinoMaryChannel": {
    "videos": [
+    {"id":"uZELKBLxx5k","ch":"UCGSt1yNG5l-jpYRLpJ5oNtA","m":"mary","title":"홍련화 [紅蓮華 l LiSA] / 토키노 메리 (Tokino Mary) Cover","pub":1797410750000,"dur":237},
     {"id":"2h-xow2kpDs","ch":"UCGSt1yNG5l-jpYRLpJ5oNtA","m":"mary","title":"시간의 비, 최종전쟁 [時ノ雨、最終戦争 l Orangestar] / 토키노 메리 (Tokino Mary) Cover","pub":1795942810000,"dur":222},
     {"id":"rKQptWhAvO0","ch":"UCGSt1yNG5l-jpYRLpJ5oNtA","m":"mary","title":"도쿄 테디베어 [東京テディベア l Neru] / 토키노 메리 (Tokino Mary) Cover","pub":1792144810000,"dur":195}
    ],
    "seen": [
+    "uZELKBLxx5k",
     "OPJSjRAPyoc",
     "IOg3v5uKmGE",
     "2h-xow2kpDs",
