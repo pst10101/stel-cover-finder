@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798138779169,
+ "updatedAt": 1798180388230,
  "channels": {
   "@ayatsunoyuni": {
    "videos": [
@@ -674,6 +674,7 @@
     {"id":"W-Xr4ceMOXI","ch":"UCAHVQ44O81aehLWfy9O6Elw","m":"tabi","title":"그 여름의 어느 날은 (あの夏のいつかは) / 아라하시 타비 Cover","pub":1686294011000,"dur":248,"o":"Luna - あの夏のいつかは"}
    ],
    "seen": [
+    "6f-WIvCUpyA",
     "ssQ8OhWDPcI",
     "bMZNOSySPw8",
     "I2rZ3zcuvsE",
@@ -972,8 +973,7 @@
     "lQe7uIpm1S0",
     "GN7k4zNkXBM",
     "a5947SDSmMk",
-    "Zhj2Vj-oUwk",
-    "1rPwUSi_1SA"
+    "Zhj2Vj-oUwk"
    ],
    "id": "UCAHVQ44O81aehLWfy9O6Elw",
    "title": "아라하시 타비 ARAHASHI TABI",
@@ -1723,6 +1723,8 @@
     {"id":"naWmFCbwi3M","ch":"UC7-m6jQLinZQWIbwm9W-1iw","m":"lize","title":"괴물 (怪物) / 아카네 리제 Cover","pub":1686290409000,"dur":209,"o":"YOASOBI「怪物」"}
    ],
    "seen": [
+    "GdqjzUXxG2g",
+    "cG1IFO8kYHo",
     "4HdfUeAXtfo",
     "vPYXOD9Q-Ek",
     "g1MoynTJQEc",
@@ -2020,9 +2022,7 @@
     "dPN-b50D8kM",
     "_qorqqcQHgo",
     "XY5wnzxhFTw",
-    "eZrrOqTaYIQ",
-    "M_X3lBCTHKQ",
-    "4dQqHwbR9dM"
+    "eZrrOqTaYIQ"
    ],
    "id": "UC7-m6jQLinZQWIbwm9W-1iw",
    "title": "아카네 리제 AKANE LIZE",
@@ -2460,6 +2460,7 @@
     {"id":"v7UNI2YuqFc","ch":"UCcA21_PzN1EhNe7xS4MJGsQ","m":"nana","title":"가짜 얼굴(yama) /하나코 나나 COVER","pub":1715932807000,"dur":151,"o":"yama『偽顔』"}
    ],
    "seen": [
+    "1zdTfxwkHxA",
     "9FNFLI3izMo",
     "EjtMOJeZ_rg",
     "cPlgtWbvH_Y",
@@ -2758,8 +2759,7 @@
     "YFURZ3uW4gk",
     "c_xvBZNKa9g",
     "fc8eV7D-ANs",
-    "Il07FqUFh08",
-    "HglYgcfrTrs"
+    "Il07FqUFh08"
    ],
    "id": "UCcA21_PzN1EhNe7xS4MJGsQ",
    "title": "하나코 나나 HANAKO NANA",
@@ -3149,6 +3149,7 @@
   },
   "UCYxLMfeX1CbMBll9MsGlzmw": {
    "videos": [
+    {"id":"6wW4LMeLkjw","ch":"UCYxLMfeX1CbMBll9MsGlzmw","m":"shibuki","title":"회전하는 하늘 토끼 [回る空うさぎ - Orange star] / 텐코 시부키(Tenko Shibuki) cover","pub":1798178410000,"dur":174},
     {"id":"3Xf1Wt7Z-RY","ch":"UCYxLMfeX1CbMBll9MsGlzmw","m":"shibuki","title":"혁명도중 [革命道中 / アイナ・ジ・エンド] / 텐코 시부키 (Tenko Shibuki) cover","pub":1792492206000,"dur":197},
     {"id":"zQp6ZZAT6ew","ch":"UCYxLMfeX1CbMBll9MsGlzmw","m":"shibuki","title":"mosi mosi? (楽音 / 사사네)  / 텐코 시부키(Tenko Shibuki) cover","pub":1788349507000,"dur":164},
     {"id":"AH8sMk7otKU","ch":"UCYxLMfeX1CbMBll9MsGlzmw","m":"shibuki","title":"친애하는 소년이여 (拝啓、少年よ / Hump Back)  / 텐코 시부키 (Tenko Shibuki) cover","pub":1782721806000,"dur":189},
@@ -3187,6 +3188,7 @@
     {"id":"KtZi0BN6lwg","ch":"UCYxLMfeX1CbMBll9MsGlzmw","m":"shibuki","title":"너에게 메롱(一二三) / 텐코 시부키(Tenko Shibuki) cover","pub":1715846407000,"dur":221}
    ],
    "seen": [
+    "6wW4LMeLkjw",
     "eENGvEr7InI",
     "MNLxpJesjvI",
     "4y5Zpw_kEIU",
@@ -3485,8 +3487,7 @@
     "4czNC3mIkTA",
     "qa99RJNa8ck",
     "7IYJzyT7MYg",
-    "ZqHke0Czwm8",
-    "WSFU_TBLttI"
+    "ZqHke0Czwm8"
    ],
    "id": "UCYxLMfeX1CbMBll9MsGlzmw",
    "title": "텐코 시부키 TENKO SHIBUKI",
