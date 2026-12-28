@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798410652599,
+ "updatedAt": 1798441302204,
  "members": [
   {"key":"yuni","name":"아야츠노 유니","short":"유니","unit":"1기 EVERYS","ch":true,"collected":true},
   {"key":"huya","name":"사키하네 후야","short":"후야","unit":"1기 EVERYS","ch":true,"collected":true},
@@ -19,6 +19,7 @@
   {"key":"gangzi","name":"강지","short":"강지","unit":"대표","ch":false,"collected":false}
  ],
  "covers": [
+  {"id":"qz_kWk2clkM","d":"2026-12-28","t":"Must Have Love [Brown Eyed Girls · SG Wannabe]","m":[],"k":["콜라보"],"o":"Brown Eyed Girls · SG Wannabe - Must Have Love","g":"스텔라이브","yt":"Must Have Love [Brown Eyed Girls · SG Wannabe] / 스텔라이브 [STELLIVE] cover"},
   {"id":"-ZzdM-prO8w","d":"2026-12-25","t":"10,000 Hours [Dan + Shay, Justin Bieber]","m":["tabi"],"k":["개인"],"yt":"10,000 Hours [Dan + Shay, Justin Bieber]ㅣ아라하시 타비 Cover"},
   {"id":"6wW4LMeLkjw","d":"2026-12-25","t":"회전하는 하늘 토끼 [回る空うさぎ - Orange star]","m":["shibuki"],"k":["개인"],"yt":"회전하는 하늘 토끼 [回る空うさぎ - Orange star] / 텐코 시부키(Tenko Shibuki) cover"},
   {"id":"C9J1wADTHWs","d":"2026-12-25","t":"후 (Whoo) [위수 (WISUE)]","m":["mashiro"],"k":["개인"],"yt":"후 (Whoo) [위수 (WISUE)] - 네네코 마시로 Cover"},
