@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798787971458,
+ "updatedAt": 1798834125408,
  "channels": {
   "@ayatsunoyuni": {
    "videos": [
@@ -340,6 +340,7 @@
     {"id":"eeIMg68ug9Y","ch":"UC0YQnenKBCu5sGb7H61n6HA","m":"huya","title":"별자리가 될 수 있다면 (星座になれたら) l 사키하네 후야(Sakihane Huya) Cover","pub":1758279606000,"dur":259}
    ],
    "seen": [
+    "zoCyf7HuuAs",
     "bgUIxaeJGws",
     "CIzEknBf1D4",
     "GPN_BvjVoZU",
@@ -638,8 +639,7 @@
     "XlVG46_xPMo",
     "0W6RSZDWfEA",
     "gsd_ZeX5DLU",
-    "fGfL_93Z78c",
-    "j4AhRJoJCD8"
+    "fGfL_93Z78c"
    ],
    "id": "UC0YQnenKBCu5sGb7H61n6HA",
    "title": "사키하네 후야 SAKIHANE HUYA",
@@ -1318,6 +1318,7 @@
   },
   "@shirayukihina": {
    "videos": [
+    {"id":"9yvSsAlbUIY","ch":"UC1afpiIuBDcjYlmruAa0HiA","m":"hina","title":"첫소리 (ハジメテノオト) / malo feat. 初音ミク | 스텔라이브 Cover","pub":1798801391000,"dur":292,"o":"malo - ハジメテノオト (feat. 初音ミク)"},
     {"id":"LmOl01G4DR4","ch":"UC1afpiIuBDcjYlmruAa0HiA","m":"hina","title":"타상연화『打上花火』[DAOKO × 요네즈켄시] | 시라유키 히나 x 아오쿠모 린 Cover 스","pub":1792582207000,"dur":290,"o":"DAOKO × 米津玄師『打上花火』"},
     {"id":"Qngf5HNfl6Q","ch":"UC1afpiIuBDcjYlmruAa0HiA","m":"hina","title":"소녀레이(少女レイ) - みきとP | 시라유키 히나 x 유즈하 리코 Cover","pub":1790499007000,"dur":290},
     {"id":"ekINzN4PQmo","ch":"UC1afpiIuBDcjYlmruAa0HiA","m":"hina","title":"아틀란티스 소녀 (Atlantis Princess) | 시라유키 히나 Cover","pub":1788266707000,"dur":212},
@@ -1371,6 +1372,7 @@
     {"id":"gBWIv6NvLcU","ch":"UC1afpiIuBDcjYlmruAa0HiA","m":"hina","title":"낙향(都落ち) / 시라유키 히나 Cover","pub":1686204009000,"dur":251,"o":"ヨルシカ - 都落ち"}
    ],
    "seen": [
+    "9yvSsAlbUIY",
     "ijQTMeMPTpQ",
     "T8qzJ10xIhw",
     "xEQMQw1COW4",
@@ -1669,8 +1671,7 @@
     "_sY6HptFKaA",
     "p43EAdI2XII",
     "Gmd3_9sjpKg",
-    "p6motNmCaVw",
-    "HHdKSoJO0Cw"
+    "p6motNmCaVw"
    ],
    "id": "UC1afpiIuBDcjYlmruAa0HiA",
    "title": "시라유키 히나 SHIRAYUKI HINA",
@@ -2096,6 +2097,7 @@
     {"id":"UWa_OiXDiQA","ch":"UCQmcltnre6aG9SkDRYZqFIg","m":"rin","title":"유령도쿄(Ayase) / 아오쿠모 린(Aokumo Rin) Cover","pub":1715850007000,"dur":203,"o":"幽霊東京/Ayase"}
    ],
    "seen": [
+    "zdUrzXFAFgU",
     "7UU7g7eKpUw",
     "Zo1WGqOUM9A",
     "y4t1nk8K7Sc",
@@ -2394,8 +2396,7 @@
     "psw7wnCkdrc",
     "GzpX4u4mbMk",
     "SGiJ_N3Mx6E",
-    "dg9vEHAgrUU",
-    "zdQK_MBgRVg"
+    "dg9vEHAgrUU"
    ],
    "id": "UCQmcltnre6aG9SkDRYZqFIg",
    "title": "아오쿠모 린 AOKUMO RIN",
@@ -3191,6 +3192,8 @@
     {"id":"KtZi0BN6lwg","ch":"UCYxLMfeX1CbMBll9MsGlzmw","m":"shibuki","title":"너에게 메롱(一二三) / 텐코 시부키(Tenko Shibuki) cover","pub":1715846407000,"dur":221}
    ],
    "seen": [
+    "f5XBzBTK-Lg",
+    "g_eQnruObNA",
     "gWcRrtklsuQ",
     "EwUENESy3e8",
     "lid1conAyKA",
@@ -3488,9 +3491,7 @@
     "4lJ9EGWny3o",
     "5NXFiMTUHNg",
     "6SRJJB594MY",
-    "6ygWLCyYdEk",
-    "P2ZsJv-o9xo",
-    "4czNC3mIkTA"
+    "6ygWLCyYdEk"
    ],
    "id": "UCYxLMfeX1CbMBll9MsGlzmw",
    "title": "텐코 시부키 TENKO SHIBUKI",
@@ -3503,6 +3504,7 @@
     {"id":"MZNKiadMo3U","ch":"UClcSEuDF_g_6g4snw_nAavw","m":"toa","title":"제육감 [第六感 l Reol] / 시즈키 토아(Shizuki Toa) Cover","pub":1792054807000,"dur":195}
    ],
    "seen": [
+    "GLykNMULVWk",
     "PFCjzOfJJEU",
     "QuPmTX-GcAU",
     "YUD_TY5Sja4",
