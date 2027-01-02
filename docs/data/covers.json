@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798872635611,
+ "updatedAt": 1798914992305,
  "members": [
   {"key":"yuni","name":"아야츠노 유니","short":"유니","unit":"1기 EVERYS","ch":true,"collected":true},
   {"key":"huya","name":"사키하네 후야","short":"후야","unit":"1기 EVERYS","ch":true,"collected":true},
@@ -19,6 +19,7 @@
   {"key":"gangzi","name":"강지","short":"강지","unit":"대표","ch":false,"collected":false}
  ],
  "covers": [
+  {"id":"GTraRQ0DKo8","d":"2027-01-02","t":"파자마 파티즈의 노래 (パジャマパーティーズのうた) [파자마 파티스 (Pajama Parties)]","m":["yuni","huya","mashiro","shibuki"],"k":["콜라보"],"yt":"파자마 파티즈의 노래 (パジャマパーティーズのうた) [파자마 파티스 (Pajama Parties)] - 네네코 마시로 x 아야츠노 유니 x 사키하네 후야 x 텐코 시부키 Cover"},
   {"id":"9yvSsAlbUIY","d":"2027-01-01","t":"첫소리 (ハジメテノオト)","m":["hina"],"k":["콜라보"],"o":"malo feat. 初音ミク","g":"스텔라이브","yt":"첫소리 (ハジメテノオト) / malo feat. 初音ミク | 스텔라이브 Cover"},
   {"id":"bgUIxaeJGws","d":"2026-12-30","t":"비밀의 화원","m":["huya"],"k":["개인"],"o":"아이유","yt":"비밀의 화원 [Secret Garden / 아이유] l 사키하네 후야(Sakihane Huya) Cover"},
   {"id":"qz_kWk2clkM","d":"2026-12-28","t":"Must Have Love [Brown Eyed Girls · SG Wannabe]","m":[],"k":["콜라보"],"o":"Brown Eyed Girls · SG Wannabe - Must Have Love","g":"스텔라이브","yt":"Must Have Love [Brown Eyed Girls · SG Wannabe] / 스텔라이브 [STELLIVE] cover"},

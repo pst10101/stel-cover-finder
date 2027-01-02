@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798872635611,
+ "updatedAt": 1798914992305,
  "channels": {
   "@ayatsunoyuni": {
    "videos": [
@@ -22,6 +22,7 @@
     {"id":"UKzvG2SP5wg","ch":"UClbYIn9LDbbFZ9w2shX3K0g","m":"yuni","title":"【아야츠노 유니】 긍지높은 아이돌 誇り高きアイドル | 한국어Cover","pub":1672812907000,"dur":256}
    ],
    "seen": [
+    "2HPpCDL74UM",
     "Mf2CVluF69M",
     "GRWI2NhcHQc",
     "74K2zOsGfWY",
@@ -320,8 +321,7 @@
     "s46tVc6EgT8",
     "_iNHQuaKuig",
     "FKgbW3n-FfQ",
-    "vE75Kh0k8MQ",
-    "HvvKdaL1kos"
+    "vE75Kh0k8MQ"
    ],
    "id": "UClbYIn9LDbbFZ9w2shX3K0g",
    "title": "아야츠노 유니 AYATSUNO YUNI",
@@ -984,6 +984,7 @@
   },
   "@neneko_mashiro": {
    "videos": [
+    {"id":"GTraRQ0DKo8","ch":"UC_eeSpMBz8PG4ssdBPnP07g","m":"mashiro","title":"파자마 파티즈의 노래 (パジャマパーティーズのうた) [파자마 파티스 (Pajama Parties)] - 네네코 마시로 x 아야츠노 유니 x 사키하네 후야 x 텐코 시부키 Cover","pub":1798884010000,"dur":220},
     {"id":"C9J1wADTHWs","ch":"UC_eeSpMBz8PG4ssdBPnP07g","m":"mashiro","title":"후 (Whoo) [위수 (WISUE)] - 네네코 마시로 Cover","pub":1798191010000,"dur":184},
     {"id":"Z5N_XqM9Nl8","ch":"UC_eeSpMBz8PG4ssdBPnP07g","m":"mashiro","title":"BUMPA [비비 (BIBI)] - 네네코 마시로 Cover","pub":1794132009000,"dur":217},
     {"id":"SiBzI2htX2o","ch":"UC_eeSpMBz8PG4ssdBPnP07g","m":"mashiro","title":"구르는 바위, 네게 아침이 내린다 [결속밴드 / 転がる岩、君に朝が降る] - 네네코 마시로 Cover","pub":1788259506000,"dur":274},
@@ -1010,6 +1011,8 @@
     {"id":"Y3McmrSFy1E","ch":"UC_eeSpMBz8PG4ssdBPnP07g","m":"mashiro","title":"퀘스천 (Question) / 네네코 마시로 Cover","pub":1686207609000,"dur":166,"o":"【meiyo】クエスチョン"}
    ],
    "seen": [
+    "GTraRQ0DKo8",
+    "fBFS-PzdS0A",
     "Gk_Uadlo4j4",
     "VuFc0lUq6ic",
     "C9J1wADTHWs",
@@ -1307,9 +1310,7 @@
     "oak08-x07sw",
     "v2T7BwqArQ0",
     "Z_rFYhUTufU",
-    "RLViPFDjjKA",
-    "9BD2NUMULi0",
-    "lOg7fLeJe0s"
+    "RLViPFDjjKA"
    ],
    "id": "UC_eeSpMBz8PG4ssdBPnP07g",
    "title": "네네코 마시로 NENEKO MASHIRO",
@@ -3192,6 +3193,7 @@
     {"id":"KtZi0BN6lwg","ch":"UCYxLMfeX1CbMBll9MsGlzmw","m":"shibuki","title":"너에게 메롱(一二三) / 텐코 시부키(Tenko Shibuki) cover","pub":1715846407000,"dur":221}
    ],
    "seen": [
+    "ek0S0UBN7wg",
     "f5XBzBTK-Lg",
     "g_eQnruObNA",
     "gWcRrtklsuQ",
@@ -3490,8 +3492,7 @@
     "CBQ6sS1_jZM",
     "4lJ9EGWny3o",
     "5NXFiMTUHNg",
-    "6SRJJB594MY",
-    "6ygWLCyYdEk"
+    "6SRJJB594MY"
    ],
    "id": "UCYxLMfeX1CbMBll9MsGlzmw",
    "title": "텐코 시부키 TENKO SHIBUKI",
@@ -3562,6 +3563,7 @@
     {"id":"rKQptWhAvO0","ch":"UCGSt1yNG5l-jpYRLpJ5oNtA","m":"mary","title":"도쿄 테디베어 [東京テディベア l Neru] / 토키노 메리 (Tokino Mary) Cover","pub":1792144810000,"dur":195}
    ],
    "seen": [
+    "Vyd7MeoVKlU",
     "u_dvpAj6ItE",
     "zelKd6RhQvU",
     "SI3Y9rT7Tpc",
